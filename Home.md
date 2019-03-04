@@ -24,3 +24,15 @@ SET PATH=%PATH%;%flutter_folder%\bin;%flutter_folder%\.pub-cache\bin;%flutter_fo
   ```shell
   mono_repo travis
   ```
+4. Edit .travis.yml and add sudo
+
+  ```yaml
+  sudo: required
+  ```
+
+5. Add permission to travis
+
+  ```bash
+  git update-index --add --chmod=+x ./tool/travis.sh
+  git commit -m "#14. Adding permisssion to travis script"
+  ```
