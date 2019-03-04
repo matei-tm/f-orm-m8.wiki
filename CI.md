@@ -1,14 +1,14 @@
-# The CI pipeline
+The CI pipeline
 
-## Introduction
+# Introduction
 
 The CI pipeline is wired to Travis. The setup was completed using [mono_repo](https://pub.dartlang.org/packages/mono_repo) package
 
-## Prerequisites
+# Prerequisites
 
 On the development machine set the 
 
-## Project setup 
+# Project setup 
 
 For each project inside the repo, a mono_pkg.yaml file must be placed inside the project folder.
 

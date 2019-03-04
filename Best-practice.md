@@ -1,12 +1,10 @@
-# Best practice
-
-## Checks before committing
+# Checks before committing
 
 ```shell
 dartfmt -w --fix src
 ```
 
-## Committing 
+# Committing 
 
 All the commits must be prefixed with an issue number. For example for issue #14 do:
 
@@ -14,7 +12,7 @@ All the commits must be prefixed with an issue number. For example for issue #14
 git commit -am "#14 Fix"
 ```
 
-## Publishing
+# Publishing
 
 ```shell
 pub publish

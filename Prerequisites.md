@@ -1,10 +1,8 @@
-# Prerequisites
+# Development environment
 
-## Development environment
+## Windows 10
 
-### Windows 10
-
-#### Configure PATH
+### Configure PATH
 
 ```DOS
 SET flutter_folder="D:\flutter"
