@@ -6,7 +6,7 @@ The CI pipeline is wired to Travis. The setup was completed using [mono_repo](ht
 
 # Prerequisites
 
-On the development machine set the 
+On the development machine verify if you followed the steps from [Prerequisites](Prerequisites)
 
 # Project setup 
 
