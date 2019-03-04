@@ -18,14 +18,16 @@ For each project inside the repo, a mono_pkg.yaml file must be placed inside the
   ```shell
   mono_repo check
   ```
-3. Run mono_repo travis from root_folder. The command will generate two files:
-   
-   - ./tool/travis.sh
-   - .travis.yml 
+3. Run mono_repo travis from root_folder. 
 
   ```shell
   mono_repo travis
   ```
+
+  The command will generate two files:
+   
+   - ./tool/travis.sh
+   - .travis.yml 
 
 4. Edit .travis.yml and add sudo
 
