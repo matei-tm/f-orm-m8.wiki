@@ -1,5 +1,5 @@
 Welcome to the Flutter ORM Mate wiki!
 
-- [Prerequisites](Prerequisites.md)
-- [Continuous Integration](CI.md)
-- [Best practice](Best-practice.md)
+- [Prerequisites](Prerequisites)
+- [Continuous Integration](CI)
+- [Best practice](Best-practice)
