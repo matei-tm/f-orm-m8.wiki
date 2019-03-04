@@ -36,3 +36,8 @@ SET PATH=%PATH%;%flutter_folder%\bin;%flutter_folder%\.pub-cache\bin;%flutter_fo
   git update-index --add --chmod=+x ./tool/travis.sh
   git commit -m "#14. Adding permisssion to travis script"
   ```
+## Checks before committing
+
+```shell
+dartfmt -w --fix src
+```
